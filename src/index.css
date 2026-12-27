@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #f4f6f9;
+    color: #0f172a;
+    transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  html.dark body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+  }
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-gb-gradient {
+  background-image: linear-gradient(135deg, #00A651 0%, #3b82f6 100%);
+}
+
+.bg-gb-gradient-subtle {
+  background-image: linear-gradient(135deg, rgba(0, 166, 81, 0.12) 0%, rgba(59, 130, 246, 0.12) 100%);
+}
+
+.text-gb-gradient {
+  background-image: linear-gradient(135deg, #00A651 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cf-card {
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+  border-bottom: 2px solid #3b82f6;
+  border-left: 2px solid #3b82f6;
+  border-radius: 16px;
+  transition: box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s ease;
+}
+
+html.dark .cf-card {
+  background-color: #1e293b;
+  border-top-color: #334155;
+  border-right-color: #334155;
+  border-bottom-color: #3b82f6;
+  border-left-color: #3b82f6;
+}
+
+.cf-card:hover {
+  box-shadow: 0 10px 28px -14px rgba(59, 130, 246, 0.25);
+}
+
+.cf-input {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cf-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+html.dark .cf-input {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+html.dark .cf-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}

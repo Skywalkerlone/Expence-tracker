@@ -1,0 +1,6 @@
+{
+  "name": "CashFlow",
+  "description": "Personal finance and expense tracker with multi-user accounts, AI category coaching, generative insights, and voice briefings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
